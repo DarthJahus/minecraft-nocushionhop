@@ -5,15 +5,21 @@
   "name": "No Cushion Hop",
   "description": "Prevents sitting on a cushion while already seated on one. Stops cushion highways.",
   "authors": ["Jahus"],
-  "license": "MIT",
-  "environment": "server",
+  "license": "Apache-2.0",
+  "contact": {
+    "homepage": "https://mc.jahus.net/projects",
+    "sources": "https://github.com/DarthJahus/minecraft-nocushionhop",
+    "issues": "https://github.com/DarthJahus/minecraft-nocushionhop/issues"
+  },
+  "icon": "assets/nocushionhop/icon.png",
+  "environment": "*",
   "entrypoints": {
     "main": ["net.jahus.nocushionhop.NoCushionHop"]
   },
   "mixins": ["no-cushion-hop.mixins.json"],
   "depends": {
     "fabricloader": ">=0.19.0",
-    "minecraft": "~26.3",
+    "minecraft": ">=26.3 <=26.4",
     "java": ">=25"
   }
 }

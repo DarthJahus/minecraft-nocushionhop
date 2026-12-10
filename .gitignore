@@ -1,0 +1,6 @@
+run/
+gradle/
+gradlew
+gradlew.bat
+build/
+.*/
